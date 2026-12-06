@@ -3,6 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="manifest" href="./manifest.webmanifest">
+<meta name="theme-color" content="#230c02">
+<link rel="icon" href="./icons/icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="./icons/icon-192.png">
 <title>A minha planta</title>
 
 <style>
@@ -244,7 +248,7 @@ app.addEventListener("pointerdown",()=>down=true);addEventListener("pointerup",(
 document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible"&&S){tick();render()}});
 addEventListener("pagehide",()=>log("close",{ms:Date.now()-T0}));
 </script>
-</body>
+<script>if("serviceWorker" in navigator && location.protocol!=="file:"){window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}))}</script></body>
 </html>
 
 
